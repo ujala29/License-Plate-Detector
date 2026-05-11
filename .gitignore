@@ -1,0 +1,11 @@
+# Virtual environments
+venv/
+wpod_env/
+.venv/
+env/
+
+# Data
+data/
+dataset
+output/
+logs/

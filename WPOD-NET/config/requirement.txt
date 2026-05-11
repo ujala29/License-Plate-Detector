@@ -1,0 +1,7 @@
+pip install opencv-python
+pip install numpy
+pip install tensorflow==2.10.0
+pip install keras
+pip install albumentations
+pip install easyocr
+pip install matplotlib
